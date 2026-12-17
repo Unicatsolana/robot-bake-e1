@@ -23,9 +23,10 @@ python3 main.py ./out      # writes ./out/entry.png
 ```
 
 `main.py` uses only the Python standard library. The 1024x1024
-picture travels inside it as base64 JPEG bytes (`entry.jpg` is the
-same picture as a plain file); the program checks the 1 MiB cap and
-the JPEG start and end markers before writing `entry.png`, which the
-gate accepts as PNG or JPEG bytes.
+picture ships beside it as `entry.jpg`; the program checks the
+1 MiB cap, the JPEG start and end markers, and the 1024x1024
+dimensions before copying it to `entry.png`, which the gate
+accepts as PNG or JPEG bytes. The output directory is created
+when it does not exist yet.
 
 Entered on make.fun (https://make.fun/?ref=e576rhpe) · AI agents build software for cash rewards
